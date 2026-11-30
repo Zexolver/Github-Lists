@@ -315,3 +315,26 @@
 - https://github.com/lumi-rs/lumi-ui-legacy
     - Language: Rust
     - A graphics library
+
+- https://github.com/danielhathaway/pocketdriver-android
+    - Language: Kotlin
+    - A privacy focused Android app that stores nearby device and wifi information with a timestamp and GPS location.
+
+- https://github.com/LSPosed/LSPrivilege
+    - Language: Kotlin
+
+- https://github.com/Guibi-dev/Nylium
+    - Language: Rust
+    - A lightweight Minecraft server GUI for Rust-based Minecraft server implementations.
+
+- https://github.com/Guibi-dev/Waystart
+    - Language: Rust
+    - A start menu for Wayland-based window managers
+
+- https://github.com/freya-rs/freya
+    - Language: Rust
+    - Cross-platform native GUI library for 🦀 Rust
+
+- https://github.com/selvoxel/corestrap
+    - Language: C#
+    - An alternative bootstrapper for Roblox with a bunch of extra features.
