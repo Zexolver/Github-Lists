@@ -338,3 +338,7 @@
 - https://github.com/selvoxel/corestrap
     - Language: C#
     - An alternative bootstrapper for Roblox with a bunch of extra features.
+
+- https://github.com/anantihero/Minecraft-Stronghold-Triangulator
+    - Language: Rust
+    - Easily find the coordinates of the stronghold in <5min with 1-2 ender eyes.
